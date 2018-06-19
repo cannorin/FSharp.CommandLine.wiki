@@ -1,5 +1,7 @@
 **Module:** `FSharp.CommandLine.Scanf`
 
+**Source:** [src/scanf.fs](https://github.com/cannorin/FSharp.CommandLine/blob/master/src/scanf.fs)
+
 ----
 
 `FSharp.CommandLine.Scanf` provides several functions to parse string into typed objects typesafely.
