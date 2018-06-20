@@ -6,6 +6,8 @@
 
 `FSharp.CommandLine.Options` provides a declarative and highly reusable command line option parser.
 
+Capable of inputs like `-f a.txt`, `--file=a.txt`, `-Wall`, `--flag+`, and `/dosstyle`. Also treats `--` ("bare double dash") correctly.
+
 Can be either used
 
 1) with `parse: CommandOption<'a> -> string list -> ('a option * string list)` function.
@@ -14,7 +16,7 @@ Can be either used
 
 3) inside [`command {}` computation expression](https://github.com/cannorin/FSharp.CommandLine/wiki/Commands).
 
-> You *should not* create your own `--help` option; this library handles them by itself.
+> You should *not* create your own `--help` option; this library handles them by itself.
 
 ## Types and Modules
 
@@ -31,7 +33,7 @@ Can be either used
 
 ```fsharp
 commandOption {
-  names ["t"; "txt"]
+  names ["t"; "txt"] // no hyphens or slashes, please!
   description "Speficy text file."
   takes (format("%s").withNames["file"])
   suggests (fun _ -> [ CommandSuggestion.Files (Some "*.txt") ])
@@ -147,4 +149,6 @@ Specifies how to handle inputs like `-abcd`.
 * `SingleHyphenStyle.SingleShort` ... treat ```-abcd``` as ```-a bcd```.
 * `SingleHyphenStyle.MergedShort` ... treat ```-abcd``` as ```-a -b -c -d```.
 
-When not specified, `MergedShort` will be used.
+When not specified, `MergedShort` will be used (it's [the UNIX tradition](https://docs.python.org/2/library/optparse.html#background)).
+
+If you want to be like gcc (`-Wall`), `SingleLong` is what you want.
