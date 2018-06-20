@@ -54,7 +54,7 @@ Here are few notes about several operators.
 ### `takes` operator
 
 ```fsharp
-takes (<parser>[.<modifier>])
+takes (<parser>[<modifier>])
 ```
 
 **Source:** [src/optionValues.fs](https://github.com/cannorin/FSharp.CommandLine/blob/master/src/optionValues.fs)
