@@ -14,7 +14,7 @@ let (idNum, name, isDead) = scanf "#%d: %s (dead:%b)"
 // val isDead : bool = true
 ```
 
-## functions
+## Functions
 
 * `scanf: PrintfFormat<..> -> 'a`
 * `tryScanf: PrintfFormat<..> -> Result<'a, exn>` ... reads from console
@@ -25,7 +25,7 @@ let (idNum, name, isDead) = scanf "#%d: %s (dead:%b)"
 * `kscanf: PrintfFormat<..> -> ('a -> 'b) -> string -> 'b`
 * `tryKscanf: PrintfFormat<..> -> ('a -> 'b) -> string -> Result<'b, exn>` ... continuation
 
-## active pattern
+## Active pattern
 
 ```fsharp
 function
