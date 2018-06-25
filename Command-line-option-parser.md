@@ -29,7 +29,7 @@ Can be either used
 
 ## Extensions in other modules
 
-* module `FSharp.CommandLine.Commands.CommandOption` ... See [Option augmentation](https://github.com/cannorin/FSharp.CommandLine/wiki/Option-augmentation).
+* `module FSharp.CommandLine.Commands.CommandOption` ... See [Option augmentation](https://github.com/cannorin/FSharp.CommandLine/wiki/Option-augmentation).
 
 
 ## Computation Expression Syntax
