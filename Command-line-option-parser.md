@@ -27,6 +27,11 @@ Can be either used
     - `val parse: (opt: CommandOption<'a>) -> (argv: string list) -> (result:'a option * remaining_args:string list)`
     - `val parseMany: (opt: CommandOption<'a>) -> (argv: string list) -> (results:option list * remaining_args:string list)` ... parses all the occurrences of specified option.
 
+## Extensions in other modules
+
+* module `FSharp.CommandLine.Commands.CommandOption` ... See [Option augmentation](https://github.com/cannorin/FSharp.CommandLine/wiki/Option-augmentation).
+
+
 ## Computation Expression Syntax
 
 `commandOption` can be used to define an option which takes an argument.
