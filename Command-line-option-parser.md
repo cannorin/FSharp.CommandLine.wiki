@@ -57,6 +57,24 @@ commandFlag {
 
 Here are few notes about several operators.
 
+### `defaultValue` operator
+
+Specifies the value to use when the option is given without argument (e.g. used like a flag). 
+
+Can only be used inside `commandOption {}`.
+
+**Example:**
+
+```fsharp
+let backupOption =
+  commandOption {
+    names ["b"]
+    description "Copy the original file to <file>."
+    takes (format("%s").map(fun file _ -> file))
+    defaultValue (fun s -> sprintf "%s.bak" s)
+  }
+```
+
 ### `takes` operator
 
 ```fsharp
@@ -73,13 +91,13 @@ Consists on two parts: the parser and the modifier.
 
 Specify how to parse the argument - the input string.
 
-**1)** `format` parser
+1. `format` parser
 
 Uses [type-safe scanf format](https://github.com/cannorin/FSharp.CommandLine/wiki/Type-safe-Scanf).
 
 The types of captured variables will be inferred from the format string.
 
-**2)** `regex` parser
+2. `regex` parser
 
 Uses .NET regex. Very similar to [the famous regex active pattern](http://www.fssnip.net/29/title/Regular-expression-active-pattern).
 
@@ -89,13 +107,13 @@ Captures variables as `string list`; no type inference here.
 
 Constructs an another type of object from the captured variables, and/or name the captures for `--help`.
 
-**&#42;)** `.map(fun .. -> ..)` modifier
+* `.map(fun .. -> ..)` modifier
 
 An obvious function to create higher constructs.
 
 The names of arguments are important here and will be respected when shown in `--help`; you don't have to use the `.withNames` modifier alongside this.
 
-**&#42;)** `.withNames[..]` / `|> withNames[..]` modifier
+* `.withNames[..]` / `|> withNames[..]` modifier
 
 A function to specify the names of the captures, used especially when `.map` is not needed but you want to make `--help` look better.
 
@@ -108,11 +126,11 @@ takes (format("%s:%i").withNames ["filename"; "index"])
 //   -f, --file=<filename>:<index>
 ```
 
-**&#42;)** `.asConst(..)` / `|> asConst ..` modifier
+* `.asConst(..)` / `|> asConst ..` modifier
 
 When there are no captures, you can use this to avoid writing `.map(fun _ -> ..)`.
 
-#### Examples
+**Examples:**
 
 ```fsharp
 let fileOption =
