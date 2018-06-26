@@ -174,3 +174,11 @@ Specifies how to handle inputs like `-abcd`.
 When not specified, `MergedShort` will be used (it's [the UNIX tradition](https://docs.python.org/2/library/optparse.html#background)).
 
 If you want to be like gcc (`-Wall`), `SingleLong` is what you want.
+
+## Short-hand definition
+
+You can also use these methods to define new options/flags with fewer keystrokes:
+
+* `Command.option(_names, _format, ?_descr, ?defVal, ?_style)`
+
+* `Command.flag(_names, ?_descr, ?_style)`
