@@ -51,7 +51,6 @@ commandOption {
 commandFlag {
   names ["f"; "force"]
   description "Use the --force, Luke!"
-  defaultValue false
   style SingleHyphenStyle.SingleLong
 }
 ```
