@@ -170,7 +170,7 @@ Specifies how to handle inputs like `-abcd`.
 
 When not specified, `MergedShort` will be used (it's [the UNIX tradition](https://docs.python.org/2/library/optparse.html#background)).
 
-If you want to be like gcc (`-Wall`), `SingleLong` is what you want.
+If you want to be like gcc (`-Wall`), `SingleShort` is what you want.
 
 ## Short-hand definition
 
