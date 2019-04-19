@@ -10,13 +10,13 @@ Capable of inputs like `-f a.txt`, `--file=a.txt`, `-Wall`, `--flag+`, and `/dos
 
 Can be either used
 
-1) with `parse: CommandOption<'a> -> string list -> ('a option * string list)` function.
+1) with `CommandOption.parse: CommandOption<'a> -> string list -> ('a option * string list)` function.
 
 2) with `| OptionParse <option> <result_deconstructor>` active pattern.
 
 3) inside [`command {}` computation expression](https://github.com/cannorin/FSharp.CommandLine/wiki/Commands).
 
-> You should *not* create your own `--help` option; this library handles them by itself.
+> You should *not* create your own `--help` option; this library handles it by itself.
 
 ## Types and Modules
 
