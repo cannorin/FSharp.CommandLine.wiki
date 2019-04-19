@@ -6,7 +6,9 @@
 
 `FSharp.Scanf` provides several functions to parse string into typed objects type-safely.
 
-`FSharp.Scanf` is available as a separate package: [`PM> Install-Package FSharp.Scanf`](https://www.nuget.org/packages/FSharp.Scanf/)
+`FSharp.Scanf` is available as a separate package:
+
+[`PM> Install-Package FSharp.Scanf`](https://www.nuget.org/packages/FSharp.Scanf/)
 
 ```fsharp
 open FSharp.Scanf
