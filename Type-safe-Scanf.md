@@ -34,7 +34,7 @@ To use them, simply open `FSharp.Scanf.Optimized` instead of `FSharp.Scanf`. The
 * `kFoo` variants take a continuation to modify the result after parsing.
 * `tryKfoo` variants do the both.
 
-### Reads from console
+### Reads a line from console
 
 * `scanfn: PrintfFormat<..> -> 'a`
 * `tryScanfn: PrintfFormat<..> -> Result<'a, exn>`
@@ -49,7 +49,7 @@ To use them, simply open `FSharp.Scanf.Optimized` instead of `FSharp.Scanf`. The
 * `ksscanf: PrintfFormat<..> -> ('a -> 'b) -> string -> 'b`
 * `tryKsscanf: PrintfFormat<..> -> ('a -> 'b) -> string -> Result<'b, exn>`
 
-### Reads from TextReader
+### Reads a line from TextReader
 
 * `fscanfn: PrintfFormat<..> -> TextReader -> 'a`
 * `tryFscanfn: PrintfFormat<..> -> TextReader -> Result<'a, exn>`
