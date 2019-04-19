@@ -78,7 +78,7 @@ let backupOption =
 takes (<parser>[<modifier>])
 ```
 
-**Source:** [src/optionValues.fs](https://github.com/cannorin/FSharp.CommandLine/blob/master/src/optionValues.fs)
+**Source:** [src/FSharp.CommandLine/optionValues.fs](https://github.com/cannorin/FSharp.CommandLine/blob/master/src/FSharp.CommandLine/optionValues.fs)
 
 Specifies how to handle the argument. Can only be used inside `commandOption {}`.
 
